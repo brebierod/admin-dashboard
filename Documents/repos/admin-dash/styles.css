@@ -1,11 +1,19 @@
 :root {
-    --white: #eee;
+    --white: #fff;
   --yellow: #f0b429;
   --blue: #1992d4;
   --gray: #e2e8f0 ;
   --bold: 900;
 }
 
+* {
+    box-sizing: border-box;
+}
+
+html {
+    padding: 0;
+    margin: 0;
+}
 
 div {
     outline: red 1px solid;
@@ -28,6 +36,8 @@ img {
     display: grid;
     grid-template: 1fr 4fr / 1fr 3fr;
     height: 900px;
+    padding: 0;
+    margin: 0;
 }
 
 .sidebar {
@@ -76,8 +86,34 @@ ul.nav {
     grid-area: 1 / 2 / 2 / 3;
     background-color: lightblue;
     display: grid;
-    grid-template: 2fr 3fr / 3fr 2fr;
+    grid-template: 80px 3fr / 3fr 2fr;
     height: 200px;
+    background-color: var(--white);
+}
+
+.search {
+    display: grid;
+    grid-template: 1fr / 24px 1fr;
+    column-gap: 12px;
+}
+
+.search img {
+    height: 24px;
+    width: 24px;
+    place-self: center;
+}
+
+.search input{
+    width: 90%;
+    height: 24px;
+    place-self: center start;
+    border-radius: 10px;
+    border-style: none;
+    background-color: var(--gray);
+}
+
+.header div {
+    padding: 12px;
 }
 
 .main-content {

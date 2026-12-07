@@ -1,3 +1,8 @@
+/* yellow color #f0b429 */
+/* blue color #1992d4 */
+/* background gray #e2e8f0 */
+/* white filter: filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(13deg) brightness(104%) contrast(104%); */
+
 div {
     outline: red 1px solid;
 }

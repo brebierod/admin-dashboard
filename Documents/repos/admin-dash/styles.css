@@ -182,12 +182,20 @@ img.img-s {
     height: 100vh;
 }
 
+.main-content h2 {
+    font-size: 20px;
+    padding-left: 24px;
+}
+
+.cards-section, .notices, .trending {
+        padding: 24px;
+}
+
 .cards-section{
     grid-area: 2 / 1 / 5 / 2;
     display: grid;
     grid-template: repeat(3, 1fr) / repeat(2, 1fr);
     gap: 24px;
-    padding: 24px;
 }
 
 .project-card {
@@ -206,6 +214,14 @@ img.img-s {
     grid-template: 1fr / 3fr 1fr 1fr 1fr;
 }
 
+.notices {
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+.trend-h2 {
+    grid-area: 3 /2 /4 / 3;
+}
+
 .trending {
-    grid-area: 3 / 2 / 5 / 3;
+    grid-area: 4 / 2 / 5 / 3;
 }

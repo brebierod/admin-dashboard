@@ -184,6 +184,14 @@ img.img-s {
 
 .cards-section{
     grid-area: 2 / 1 / 5 / 2;
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(2, 1fr);
+    gap: 24px;
+    padding: 24px;
+}
+
+.project-card {
+
 }
 
 .trending {

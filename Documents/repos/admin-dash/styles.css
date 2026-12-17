@@ -176,5 +176,16 @@ img.img-s {
 
 .main-content {
     grid-area: 2 / 2 / 3 / 3;
-    background-color: lightyellow;
+    background-color: var(--gray);
+    display: grid;
+    grid-template: 50px 1fr 50px 1fr / 2fr 1fr;
+    height: 100vh;
+}
+
+.cards-section{
+    grid-area: 2 / 1 / 5 / 2;
+}
+
+.trending {
+    grid-area: 3 / 2 / 5 / 3;
 }

@@ -126,7 +126,13 @@ img.img-s {
     width:  42px;
     border-radius: 100% ;
 }
-
+ 
+.profile {
+    display: grid;
+    grid-template: 1fr / 48px 70px 1fr;
+    justify-content: center;
+    align-items: center;
+}
 
 .greeting {
     display: grid;

@@ -216,6 +216,21 @@ img.img-s {
 
 .notices {
     grid-area: 2 / 2 / 3 / 3;
+    background-color: var(--white);
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.notices p {
+    margin-top: 0px;
+}
+
+.notices h4 {
+    margin-bottom: 2px;
+}
+
+.notices div:nth-child(1), .notices div:nth-child(2) {
+    border-bottom: 1px solid var(--gray);
 }
 
 .trend-h2 {

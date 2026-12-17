@@ -179,7 +179,7 @@ img.img-s {
     background-color: var(--gray);
     display: grid;
     grid-template: 50px 1fr 50px 1fr / 2fr 1fr;
-    height: 100vh;
+    height: fit-content;
     padding-right: 24px;
 }
 
@@ -225,7 +225,7 @@ img.img-s {
     background-color: var(--white);
     border-radius: 10px;
     font-size: 14px;
-    margin-bottom: 24px;
+    height: fit-content;
 }
 
 .notices p {
@@ -247,4 +247,32 @@ img.img-s {
 
 .trending {
     grid-area: 4 / 2 / 5 / 3;
+    display: grid;
+    height: 300px;
+    background-color: var(--white);
+    padding: 16px;
+    border-radius: 10px;
+}
+
+.trend {
+    display: grid;
+    grid-template: 1fr 1fr / 50px 3fr;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.trend p {
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+.trend img {
+    grid-area: 1 / 1 / 3 / 2;;
+}
+
+.handle {
+    grid-area: 1 / 2 / 2 / 3;
+    font-weight: bold;
 }

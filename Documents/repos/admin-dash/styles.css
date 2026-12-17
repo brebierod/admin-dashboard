@@ -201,6 +201,11 @@ img.img-s {
     font-weight: var(--bold);
 }
 
+.project-action-icons {
+    display: grid;
+    grid-template: 1fr / 3fr 1fr 1fr 1fr;
+}
+
 .trending {
     grid-area: 3 / 2 / 5 / 3;
 }

@@ -197,6 +197,10 @@ img.img-s {
     border-left: 10px solid var(--yellow);
 }
 
+.all-projects h3 {
+    font-weight: var(--bold);
+}
+
 .trending {
     grid-area: 3 / 2 / 5 / 3;
 }

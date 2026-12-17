@@ -158,6 +158,21 @@ img.img-s {
     margin: 0;
 }
 
+.actions {
+    display: grid;
+    grid-template: 1fr / 1fr 1fr 1fr;
+    gap: 36px;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-item {
+    background-color: var(--blue);
+    border-radius: 50px;
+    text-align: center;
+    color: var(--white);
+    font-weight: var(--bold);
+}
 
 .main-content {
     grid-area: 2 / 2 / 3 / 3;

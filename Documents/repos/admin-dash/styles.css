@@ -180,6 +180,7 @@ img.img-s {
     display: grid;
     grid-template: 50px 1fr 50px 1fr / 2fr 1fr;
     height: 100vh;
+    padding-right: 24px;
 }
 
 .main-content h2 {
@@ -219,6 +220,7 @@ img.img-s {
     background-color: var(--white);
     border-radius: 10px;
     font-size: 14px;
+    margin-bottom: 24px;
 }
 
 .notices p {
@@ -226,7 +228,7 @@ img.img-s {
 }
 
 .notices h4 {
-    margin-bottom: 2px;
+    margin-bottom: 0;
 }
 
 .notices div:nth-child(1), .notices div:nth-child(2) {
